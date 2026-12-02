@@ -1,17 +1,25 @@
-﻿namespace Project02
+﻿using Practice.CW;
+
+namespace Project02
 {
+
     internal class Program
     {
+        enum Grade
+        {
+            A,
+            B,
+            C, 
+            D,
+            F
+
+                ,sgd=7
+
+        }
         static void Main(string[] args)
         {
-            Console.WriteLine("enter your age");
-            int age = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("enter your name");
-            string name = Console.ReadLine();
-            Console.WriteLine("enter your salary");
-            long salary = Convert.ToInt64(Console.ReadLine());
-
-            Console.WriteLine($" age:{age} name:{name}   salary:{salary} ");
+            Grade g = Grade.C | Grade.B|Grade.F;// bitwise operator 010 or 001 or 100=111
+            Console.WriteLine(g);
         }
     }
 }

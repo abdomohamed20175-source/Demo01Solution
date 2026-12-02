@@ -1,5 +1,8 @@
 ﻿using System.Runtime.InteropServices;
 using System.Text;
+using Another_Class;
+using Practice.CW;
+
 
 
 
@@ -14,13 +17,14 @@ namespace Practice
         }
         static void Main(string[] args)
         {
+            TypeB t = new TypeB();
+            t.print();
 
 
-
-          Program p=new Program();
+            Program p=new Program();
             p.print(name:"moahemd",age:9);
-
-
+           int mn=  MathHelp.Subtract(5, 3);
+            Console.WriteLine(mn );
 
 
         }
