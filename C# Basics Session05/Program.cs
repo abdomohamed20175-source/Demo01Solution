@@ -59,7 +59,7 @@
             Console.WriteLine("----------------------");
             //question 9
             string genreText02 = "Mystery";
-            //Genre parsedGenre02 = (Genre)Enum.Parse(typeof(Genre),genreText02);  Runtime Error
+            //Genre parsedGenre02 = (Genre)Enum.Parse(typeof(Genre), genreText02); Runtime Error
             //Console.WriteLine(parsedGenre02);
 
             Console.WriteLine("----------------------");

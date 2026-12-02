@@ -7,11 +7,11 @@ namespace OOP_Session02
     internal struct DeliveryCenter
     {
         private Shipment[] shipments = new Shipment[20];
-        private string CenterName;
+        public string CenterName;
 
         public DeliveryCenter()
         {
-            shipments = new Shipment[10];
+            shipments = new Shipment[20];
         }
 
 
@@ -84,11 +84,13 @@ namespace OOP_Session02
         }
         public void PrintAllShipments()
         {
-            for (int i = 0; i < shipments.Length; i++)
+            for (int i = 0; i < 3; i++)
             {
                 if (string.IsNullOrWhiteSpace(shipments[i].TrackingCode))
                 {
-                    shipments[i].PrintShipment();
+                    Console.WriteLine($"trackingCode :{shipments[i].TrackingCode}    destination: {shipments[i].Destination}   weight: {shipments[i].Weight}   Delvry fee{shipments[i].DeliveryFee}" +
+                        $" Estimated Cost: {shipments[i].EstimatedCost}"  
+                        );
                 }
             }
         }

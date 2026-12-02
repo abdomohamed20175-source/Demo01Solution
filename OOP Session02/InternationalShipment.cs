@@ -6,9 +6,11 @@ namespace OOP_Session02
 {
     internal class InternationalShipment : Shipment
     {
-
-        public InternationalShipment(string trackingCode, string description, int weight, int deliveryFee, DeliveryAddress destination, string destinationCountry, int customsFee) :
-            base(trackingCode, description, weight, deliveryFee, destination)
+        public InternationalShipment()
+        {
+        }
+        public InternationalShipment(string trackingCode, string description, int weight, int deliveryFee, string destinationCountry, int customsFee) :
+            base(trackingCode, description, weight, deliveryFee)
         {
             this.destinationCountry = destinationCountry;
             this.customsFee = customsFee;
