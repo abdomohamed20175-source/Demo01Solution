@@ -14,14 +14,14 @@ namespace OOP_Session02
 
 
         public DeliveryAddress Destination { get; set; }
-        public Shipment(string trackingCode, string description, int weight, int Deliveryfee, DeliveryAddress Destination)
+        public Shipment(string trackingCode, string description, int weight, int Deliveryfee)
         {
 
             this.trackingCode = trackingCode;
             this.description = description;
             this.weight = weight;
             this.DeliveryFee = DeliveryFee;
-            this.Destination = Destination;
+          
 
         }
         public Shipment(string trackingCode)
@@ -84,7 +84,8 @@ namespace OOP_Session02
         }
         public int DeliveryFee
         {
-            private set
+            get { return Deliveryfee; }
+            set
             {
                 if (value < 0)
                 {
@@ -92,7 +93,7 @@ namespace OOP_Session02
                 }
                 Deliveryfee = value;
             }
-            get { return Deliveryfee; }
+           
 
         }
         public virtual int EstimatedCost
@@ -102,6 +103,9 @@ namespace OOP_Session02
 
         }
 
+        public Shipment()
+        {
+        }
 
         public int UpdateDeliveryFee(decimal newFee)
         {

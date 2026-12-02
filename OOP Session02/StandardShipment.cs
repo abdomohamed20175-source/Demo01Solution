@@ -6,8 +6,11 @@ namespace OOP_Session02
 {
     internal class StandardShipment : Shipment
     {
-        public StandardShipment(string trackingCode, string description, int weight, int deliveryFee, DeliveryAddress destination) :
-            base(trackingCode, description, weight, deliveryFee, destination)
+        public StandardShipment()
+        {
+        }
+        public StandardShipment(string trackingCode, string description, int weight, int deliveryFee) :
+            base(trackingCode, description, weight, deliveryFee)
         {
         }
 

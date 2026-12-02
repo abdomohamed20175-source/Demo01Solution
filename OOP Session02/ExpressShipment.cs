@@ -7,26 +7,27 @@ namespace OOP_Session02
     internal class ExpressShipment : Shipment
 
     {
+        public decimal extraFee;
         public decimal ExtraFee
         {
             set
             {
-                if (value > 0)
+                if (value < 0)
                 {
-                    ExtraFee += value;
+                throw new ArgumentException("Extra fee must be a positive value.");
                 }
-                else
-                {
-                    throw new ArgumentException("Extra fee must be a positive value.");
-                }
+                
+                    extraFee = value;
+                
+                
 
             }
-            get { return ExtraFee; }
+            get { return extraFee; }
 
 
         }
-        public ExpressShipment(string trackingcode, string describtion, int weight, int deliveryFee, DeliveryAddress destination,decimal ExtraFee) :
-            base(trackingcode, describtion, weight, deliveryFee, destination)
+        public ExpressShipment(string trackingcode, string describtion, int weight, int deliveryFee,decimal ExtraFee) :
+            base(trackingcode, describtion, weight, deliveryFee)
         {
             this.ExtraFee = ExtraFee;
         }
