@@ -92,7 +92,7 @@ namespace C__Basics_Session02
             // question10
 
             int copies = 100;
-            //Object boxedCopies = copies;
+            object boxedCopies = copies;
             int newCopies = (int)boxedCopies;
             Console.WriteLine(boxedCopies);
             Console.WriteLine(copies);
