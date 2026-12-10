@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="C# Basics Session02/C# Basics Session02.csproj" Id="259a2dbb-1924-4242-b336-4eb22ef10783" />
   <Project Path="C# Basics Session05/C# Basics Session05.csproj" Id="0df0e4a2-3d8a-4324-bdc4-913e815bbc59" />
   <Project Path="Day1Route/Day1Route.csproj" />
   <Project Path="OOP Session01/OOP Session01.csproj" Id="d09e4f35-bf33-42e5-a51a-2e4b603ca432" />
@@ -6,8 +7,6 @@
   <Project Path="OOP Session03/OOP Session03.csproj" Id="8e53cdd2-777b-4bcc-b29b-dbd00fd5bfd1" />
   <Project Path="Practice/Practice.csproj" Id="8d245c7b-29ad-46fe-a75d-2d05ef8d97df" />
   <Project Path="Project02/Project02.csproj" Id="ab7f83ef-287f-4335-a5c2-4c9a59905bbf" />
-  <Project Path="Task1/C# Basics Session02.csproj" Id="42f0f682-e708-4ba8-9359-b9d18651bb3e" />
-  <Project Path="Task2/C# Basics Session03.csproj" Id="00d374ce-b183-4193-931e-46982b1b5381" />
   <Project Path="Task3/Task3.csproj" Id="86bab788-78c8-42b6-ad0a-98a4332843df" />
   <Project Path="TaskSession_5/TaskSession_5.csproj" Id="c1592e0d-db66-4868-9784-2620752888c3" />
 </Solution>
